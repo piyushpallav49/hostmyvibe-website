@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/XPhive/internl-website -type d ! -path */node_modules/* ! -path */.next/* ! -path */.git/*)"
+    ]
+  }
+}

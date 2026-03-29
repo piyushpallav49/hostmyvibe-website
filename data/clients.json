@@ -1,0 +1,26 @@
+{
+  "nike": {
+    "name": "Nike Mountain Retreat",
+    "heroTitle": "Train Above the Clouds",
+    "stays": [
+      {
+        "name": "Alpine Lodge",
+        "price": 4000
+      },
+      {
+        "name": "Summit Cabin",
+        "price": 6500
+      }
+    ]
+  },
+  "gatorade": {
+    "name": "Gatorade Performance Camp",
+    "heroTitle": "Hydrate. Perform. Repeat.",
+    "stays": [
+      {
+        "name": "Athlete Base",
+        "price": 3000
+      }
+    ]
+  }
+}
