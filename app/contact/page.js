@@ -138,26 +138,17 @@ export default async function Contact() {
             style={{
               fontSize: 15,
               fontWeight: 600,
-              margin: "0 0 6px",
+              margin: "0 0 20px",
               color: "#111",
               letterSpacing: "0.01em",
+              textAlign: "center",
             }}
           >
             Get in Touch
           </h2>
-          <p
-            style={{
-              fontSize: 13,
-              color: "#999",
-              margin: "0 0 20px",
-              lineHeight: 1.5,
-            }}
-          >
-            Feel free to reach out to us!
-          </p>
 
           {/* Buttons */}
-          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
             {/* Call Us */}
             <a
               href={`tel:${phone}`}
