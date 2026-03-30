@@ -104,8 +104,7 @@ export default async function Home() {
           alt={`${data.name} hero`}
           style={{
             width: "100%",
-            height: "74vw",
-            maxHeight: 500,
+            height: "80vh",
             objectFit: "cover",
             display: "block",
           }}
