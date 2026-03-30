@@ -128,7 +128,7 @@ export default async function Stays() {
             <article key={i}>
               {/* Carousel */}
               <StayCarousel
-                images={stay.images || [stay.image]}
+                images={stay.images || []}
                 name={stay.name}
               />
 

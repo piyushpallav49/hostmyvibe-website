@@ -223,7 +223,7 @@ export default async function Home() {
                 }}
               >
                 <img
-                  src={stay.image}
+                  src={stay.images?.[0]}
                   alt={stay.name}
                   style={{
                     width: "100%",
