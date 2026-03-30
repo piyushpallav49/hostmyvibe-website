@@ -121,7 +121,7 @@ export default async function Home() {
           {[
             { label: "Stays", href: "/stays" },
             { label: "FAQ", href: "#faq" },
-            { label: "Contact", href: "#contact" },
+            { label: "Contact", href: "/contact" },
           ].map(({ label, href }) => (
             <a
               key={label}
