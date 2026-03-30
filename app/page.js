@@ -317,17 +317,17 @@ export default async function Home() {
         style={{
           padding: "56px 24px 64px",
           textAlign: "center",
-          backgroundColor: "#141414",
+          backgroundColor: "#ffffff",
         }}
       >
         <h2
           style={{
-            fontSize: 26,
+            fontSize: 22,
             fontWeight: 500,
             letterSpacing: "-0.01em",
             lineHeight: 1.25,
             margin: "0 0 32px",
-            color: "#ffffff",
+            color: "#1a1a1a",
           }}
         >
           Plan your escape
