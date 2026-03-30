@@ -29,31 +29,56 @@
         "name": "The Cedar Nest",
         "description": "A timber sanctuary tucked into old growth pines with floor-to-ceiling glass walls that invite the forest in. Wake up to birdsong and filtered morning light.",
         "price": 8500,
-        "image": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?w=800&q=85"
+        "image": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?w=800&q=85",
+        "images": [
+          "https://images.unsplash.com/photo-1542718610-a1d656d1884c?w=800&q=85",
+          "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800&q=85",
+          "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=85"
+        ]
       },
       {
         "name": "White Sands Villa",
         "description": "Sun-drenched minimalism by the Mediterranean. Features a private infinity pool and salt-air breezes that carry the scent of jasmine through whitewashed rooms.",
         "price": 12000,
-        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=85"
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=85",
+        "images": [
+          "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=85",
+          "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=85",
+          "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&q=85"
+        ]
       },
       {
         "name": "Luna Stone House",
         "description": "A restored heritage home carved into volcanic rock. Earthy tones, organic textures, and quiet lunar energy make this a rare retreat for deep rest.",
         "price": 9500,
-        "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85"
+        "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85",
+        "images": [
+          "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85",
+          "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=85",
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=85"
+        ]
       },
       {
         "name": "Azure Edge",
         "description": "Perched on a dramatic cliffside, this glass house offers 360-degree ocean views and total seclusion. Architecture and nature in perfect conversation.",
         "price": 15000,
-        "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=85"
+        "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=85",
+        "images": [
+          "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=85",
+          "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&q=85",
+          "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&q=85"
+        ]
       },
       {
         "name": "The Foundry Loft",
         "description": "Raw industrial textures meet refined comfort. High ceilings, concrete finishes, and city skyline views — an urban sanctuary for the design-minded traveler.",
         "price": 7500,
-        "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=85"
+        "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=85",
+        "images": [
+          "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=85",
+          "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=85",
+          "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=85"
+        ]
       }
     ],
     "gallery": [

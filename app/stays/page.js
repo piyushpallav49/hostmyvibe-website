@@ -1,6 +1,7 @@
 import { headers } from "next/headers";
 import { Inter } from "next/font/google";
 import { getClientData } from "../../lib/getClientData";
+import StayCarousel from "./StayCarousel";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -125,26 +126,11 @@ export default async function Stays() {
         <div style={{ display: "flex", flexDirection: "column", gap: 52 }}>
           {data.stays.map((stay, i) => (
             <article key={i}>
-              {/* Image */}
-              <div
-                style={{
-                  borderRadius: 12,
-                  overflow: "hidden",
-                  marginBottom: 18,
-                  backgroundColor: "#f0f0f0",
-                }}
-              >
-                <img
-                  src={stay.image}
-                  alt={stay.name}
-                  style={{
-                    width: "100%",
-                    aspectRatio: "16/10",
-                    objectFit: "cover",
-                    display: "block",
-                  }}
-                />
-              </div>
+              {/* Carousel */}
+              <StayCarousel
+                images={stay.images || [stay.image]}
+                name={stay.name}
+              />
 
               {/* Name */}
               <h2
