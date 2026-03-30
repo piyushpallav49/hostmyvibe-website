@@ -86,6 +86,7 @@ export default async function Home() {
         }
         @media (min-width: 1024px) {
           .ig-embed-frame { height: 1000px !important; }
+          .ig-embed-wrap { width: 50%; }
         }
       `}</style>
 
@@ -363,6 +364,7 @@ export default async function Home() {
       {data.instagram && (
         <section style={{ padding: "0 24px 52px" }}>
           <div
+            className="ig-embed-wrap"
             style={{
               borderRadius: 12,
               overflow: "hidden",
