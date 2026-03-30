@@ -47,6 +47,41 @@ export default async function Home() {
         minHeight: "100vh",
       }}
     >
+      {/* ── RESPONSIVE STYLES ── */}
+      <style>{`
+        @media (min-width: 768px) {
+          .stays-list {
+            gap: 72px !important;
+          }
+          .stay-card {
+            display: flex !important;
+            flex-direction: row;
+            align-items: center;
+            gap: 52px;
+          }
+          .stay-card-even {
+            flex-direction: row-reverse;
+          }
+          .stay-card-image {
+            width: 52%;
+            flex-shrink: 0;
+            margin-bottom: 0 !important;
+          }
+          .stay-card-image img {
+            aspect-ratio: unset !important;
+            height: 340px;
+          }
+          .stay-card-text h3 {
+            font-size: 22px !important;
+            margin-bottom: 10px !important;
+          }
+          .stay-card-text p {
+            font-size: 15px !important;
+            line-height: 1.7 !important;
+          }
+        }
+      `}</style>
+
       {/* ── NAVBAR ── */}
       <nav
         style={{
@@ -174,10 +209,12 @@ export default async function Home() {
         </div>
 
         {/* Stay cards */}
-        <div style={{ display: "flex", flexDirection: "column", gap: 40 }}>
+        <div className="stays-list" style={{ display: "flex", flexDirection: "column", gap: 40 }}>
           {data.stays.map((stay, i) => (
-            <div key={i}>
+            <div key={i} className={`stay-card ${i % 2 !== 0 ? "stay-card-even" : ""}`}>
+              {/* Image */}
               <div
+                className="stay-card-image"
                 style={{
                   borderRadius: 10,
                   overflow: "hidden",
@@ -196,28 +233,31 @@ export default async function Home() {
                   }}
                 />
               </div>
-              <h3
-                style={{
-                  fontSize: 16,
-                  fontWeight: 500,
-                  margin: "0 0 6px",
-                  letterSpacing: "0.01em",
-                  color: "#111",
-                }}
-              >
-                {stay.name}
-              </h3>
-              <p
-                style={{
-                  fontSize: 13,
-                  color: "#777",
-                  margin: 0,
-                  lineHeight: 1.55,
-                  fontWeight: 400,
-                }}
-              >
-                {stay.description}
-              </p>
+              {/* Text */}
+              <div className="stay-card-text">
+                <h3
+                  style={{
+                    fontSize: 16,
+                    fontWeight: 500,
+                    margin: "0 0 6px",
+                    letterSpacing: "0.01em",
+                    color: "#111",
+                  }}
+                >
+                  {stay.name}
+                </h3>
+                <p
+                  style={{
+                    fontSize: 13,
+                    color: "#777",
+                    margin: 0,
+                    lineHeight: 1.55,
+                    fontWeight: 400,
+                  }}
+                >
+                  {stay.description}
+                </p>
+              </div>
             </div>
           ))}
         </div>
