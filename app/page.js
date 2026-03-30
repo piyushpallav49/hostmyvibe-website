@@ -81,34 +81,6 @@ export default async function Home() {
           }
         }
 
-        /* Instagram strip */
-        .ig-strip {
-          display: flex;
-          gap: 8px;
-          overflow-x: auto;
-          scroll-snap-type: x mandatory;
-          -webkit-overflow-scrolling: touch;
-          scrollbar-width: none;
-          padding-bottom: 2px;
-        }
-        .ig-strip::-webkit-scrollbar { display: none; }
-        .ig-thumb {
-          flex-shrink: 0;
-          width: 140px;
-          height: 140px;
-          border-radius: 10px;
-          overflow: hidden;
-          scroll-snap-align: start;
-          background: #f0f0f0;
-        }
-        .ig-thumb img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          display: block;
-          transition: transform 0.3s ease;
-        }
-        .ig-thumb:hover img { transform: scale(1.05); }
       `}</style>
 
       {/* ── NAVBAR ── */}
@@ -381,76 +353,26 @@ export default async function Home() {
         </section>
       )}
 
-      {/* ── MOMENTS FROM HERE (Instagram) ── */}
+      {/* ── INSTAGRAM EMBED ── */}
       {data.instagram && (
-        <section style={{ padding: "0 0 52px" }}>
-          {/* Header */}
+        <section style={{ padding: "0 24px 52px" }}>
           <div
             style={{
-              display: "flex",
-              justifyContent: "space-between",
-              alignItems: "baseline",
-              padding: "0 24px",
-              marginBottom: 16,
+              borderRadius: 12,
+              overflow: "hidden",
+              border: "1px solid #efefef",
             }}
           >
-            <h2 style={{ fontSize: 22, fontWeight: 500, margin: 0, letterSpacing: "-0.01em" }}>
-              Moments from here
-            </h2>
-            <a
-              href={data.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ fontSize: 12, color: "#999", textDecoration: "none", letterSpacing: "0.04em" }}
-            >
-              View All
-            </a>
-          </div>
-
-          {/* Scrollable thumbnail strip — full bleed, padding on first/last via scroll padding */}
-          <div className="ig-strip" style={{ paddingLeft: 24, paddingRight: 24 }}>
-            {(data.instagramThumbnails || []).map((src, i) => (
-              <a
-                key={i}
-                href={data.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="ig-thumb"
-              >
-                <img src={src} alt={`Moment ${i + 1}`} />
-              </a>
-            ))}
-          </div>
-
-          {/* Follow CTA */}
-          <div style={{ padding: "20px 24px 0", textAlign: "center" }}>
-            <a
-              href={data.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 8,
-                padding: "11px 22px",
-                borderRadius: 999,
-                border: "1.5px solid #d0d0d0",
-                backgroundColor: "#fff",
-                color: "#1a1a1a",
-                fontSize: 13,
-                fontWeight: 500,
-                textDecoration: "none",
-                letterSpacing: "0.01em",
-              }}
-            >
-              {/* Instagram icon */}
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <circle cx="12" cy="12" r="4"/>
-                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
-              </svg>
-              Follow on Instagram
-            </a>
+            <iframe
+              src={`https://www.instagram.com/${data.instagram.split("/").filter(Boolean).pop()}/embed/`}
+              width="100%"
+              height="480"
+              frameBorder="0"
+              scrolling="no"
+              allowTransparency="true"
+              allow="encrypted-media"
+              style={{ display: "block", border: "none" }}
+            />
           </div>
         </section>
       )}
