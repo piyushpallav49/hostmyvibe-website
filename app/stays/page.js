@@ -210,7 +210,7 @@ export default async function Stays() {
 
                 {/* Inquire Now */}
                 <a
-                  href={`https://wa.me/${waPhone}?text=Hi%2C%20I'm%20interested%20in%20${encodeURIComponent(stay.name)}`}
+                  href={`https://wa.me/${waPhone}?text=${encodeURIComponent(`Hi, I saw your stay and am interested in booking ${stay.name}.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{
