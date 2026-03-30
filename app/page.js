@@ -287,11 +287,12 @@ export default async function Home() {
             style={{
               display: "grid",
               gridTemplateColumns: "2fr 3fr",
+              gridTemplateRows: "clamp(160px, 32vw, 280px)",
               gap: 8,
             }}
           >
-            {/* img4 — smaller left, square */}
-            <div style={{ borderRadius: 12, overflow: "hidden", aspectRatio: "1/1" }}>
+            {/* img4 — smaller left */}
+            <div style={{ borderRadius: 12, overflow: "hidden" }}>
               <img
                 src={data.gallery[3]}
                 alt="Gallery 4"
@@ -299,8 +300,8 @@ export default async function Home() {
               />
             </div>
 
-            {/* img5 — wider right, 4:3 */}
-            <div style={{ borderRadius: 12, overflow: "hidden", aspectRatio: "4/3" }}>
+            {/* img5 — wider right */}
+            <div style={{ borderRadius: 12, overflow: "hidden" }}>
               <img
                 src={data.gallery[4]}
                 alt="Gallery 5"
