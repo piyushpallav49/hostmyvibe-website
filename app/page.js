@@ -242,7 +242,7 @@ export default async function Home() {
             style={{
               display: "grid",
               gridTemplateColumns: "3fr 2fr",
-              gridTemplateRows: "1fr 1fr",
+              gridTemplateRows: "auto auto",
               gap: 8,
               marginBottom: 8,
             }}
@@ -259,25 +259,25 @@ export default async function Home() {
               <img
                 src={data.gallery[0]}
                 alt="Gallery 1"
-                style={{ width: "100%", height: "100%", minHeight: 380, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
               />
             </div>
 
-            {/* img2 — top right */}
-            <div style={{ gridColumn: 2, gridRow: 1, borderRadius: 12, overflow: "hidden" }}>
+            {/* img2 — top right, 4:3 aspect ratio */}
+            <div style={{ gridColumn: 2, gridRow: 1, borderRadius: 12, overflow: "hidden", aspectRatio: "4/3" }}>
               <img
                 src={data.gallery[1]}
                 alt="Gallery 2"
-                style={{ width: "100%", height: 186, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
               />
             </div>
 
-            {/* img3 — bottom right */}
-            <div style={{ gridColumn: 2, gridRow: 2, borderRadius: 12, overflow: "hidden" }}>
+            {/* img3 — bottom right, 4:3 aspect ratio */}
+            <div style={{ gridColumn: 2, gridRow: 2, borderRadius: 12, overflow: "hidden", aspectRatio: "4/3" }}>
               <img
                 src={data.gallery[2]}
                 alt="Gallery 3"
-                style={{ width: "100%", height: 186, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
               />
             </div>
           </div>
@@ -290,21 +290,21 @@ export default async function Home() {
               gap: 8,
             }}
           >
-            {/* img4 — smaller left */}
-            <div style={{ borderRadius: 12, overflow: "hidden" }}>
+            {/* img4 — smaller left, square */}
+            <div style={{ borderRadius: 12, overflow: "hidden", aspectRatio: "1/1" }}>
               <img
                 src={data.gallery[3]}
                 alt="Gallery 4"
-                style={{ width: "100%", height: 200, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
               />
             </div>
 
-            {/* img5 — wider right */}
-            <div style={{ borderRadius: 12, overflow: "hidden" }}>
+            {/* img5 — wider right, 4:3 */}
+            <div style={{ borderRadius: 12, overflow: "hidden", aspectRatio: "4/3" }}>
               <img
                 src={data.gallery[4]}
                 alt="Gallery 5"
-                style={{ width: "100%", height: 200, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
               />
             </div>
           </div>
