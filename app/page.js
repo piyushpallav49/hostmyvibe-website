@@ -238,57 +238,74 @@ export default async function Home() {
             Gallery
           </h2>
 
-          {/* 5-image asymmetric grid */}
+          {/* ── Top block: img1 tall left (spans 2 rows) + img2/img3 stacked right ── */}
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "55fr 45fr",
-              gridTemplateRows: "auto auto auto",
+              gridTemplateColumns: "3fr 2fr",
+              gridTemplateRows: "1fr 1fr",
               gap: 8,
+              marginBottom: 8,
             }}
           >
-            {/* img 1 — top left, landscape */}
-            <div style={{ borderRadius: 8, overflow: "hidden", gridColumn: 1, gridRow: 1 }}>
+            {/* img1 — tall portrait, left, spans both rows */}
+            <div
+              style={{
+                gridColumn: 1,
+                gridRow: "1 / 3",
+                borderRadius: 12,
+                overflow: "hidden",
+              }}
+            >
               <img
                 src={data.gallery[0]}
                 alt="Gallery 1"
-                style={{ width: "100%", height: 138, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "100%", minHeight: 380, objectFit: "cover", display: "block" }}
               />
             </div>
 
-            {/* img 2 — right column, spans rows 1 & 2 */}
-            <div style={{ borderRadius: 8, overflow: "hidden", gridColumn: 2, gridRow: "1 / 3" }}>
+            {/* img2 — top right */}
+            <div style={{ gridColumn: 2, gridRow: 1, borderRadius: 12, overflow: "hidden" }}>
               <img
                 src={data.gallery[1]}
                 alt="Gallery 2"
-                style={{ width: "100%", height: "100%", minHeight: 200, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: 186, objectFit: "cover", display: "block" }}
               />
             </div>
 
-            {/* img 3 — bottom of left col row 2 */}
-            <div style={{ borderRadius: 8, overflow: "hidden", gridColumn: 1, gridRow: 2 }}>
+            {/* img3 — bottom right */}
+            <div style={{ gridColumn: 2, gridRow: 2, borderRadius: 12, overflow: "hidden" }}>
               <img
                 src={data.gallery[2]}
                 alt="Gallery 3"
-                style={{ width: "100%", height: 68, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: 186, objectFit: "cover", display: "block" }}
               />
             </div>
+          </div>
 
-            {/* img 4 — row 3 left */}
-            <div style={{ borderRadius: 8, overflow: "hidden", gridColumn: 1, gridRow: 3 }}>
+          {/* ── Bottom block: img4 small left + img5 wide right ── */}
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "2fr 3fr",
+              gap: 8,
+            }}
+          >
+            {/* img4 — smaller left */}
+            <div style={{ borderRadius: 12, overflow: "hidden" }}>
               <img
                 src={data.gallery[3]}
                 alt="Gallery 4"
-                style={{ width: "100%", height: 138, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: 200, objectFit: "cover", display: "block" }}
               />
             </div>
 
-            {/* img 5 — row 3 right */}
-            <div style={{ borderRadius: 8, overflow: "hidden", gridColumn: 2, gridRow: 3 }}>
+            {/* img5 — wider right */}
+            <div style={{ borderRadius: 12, overflow: "hidden" }}>
               <img
                 src={data.gallery[4]}
                 alt="Gallery 5"
-                style={{ width: "100%", height: 138, objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: 200, objectFit: "cover", display: "block" }}
               />
             </div>
           </div>
