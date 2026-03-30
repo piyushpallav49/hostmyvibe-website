@@ -35,6 +35,38 @@ export default async function Stays() {
         padding: 0,
       }}
     >
+      {/* ── RESPONSIVE STYLES ── */}
+      <style>{`
+        @media (min-width: 768px) {
+          .stays-list {
+            gap: 72px !important;
+          }
+          .stay-article {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            gap: 52px;
+          }
+          .stay-carousel-wrap {
+            width: 52%;
+            flex-shrink: 0;
+          }
+          .stay-carousel-wrap > div {
+            margin-bottom: 0 !important;
+          }
+          .stay-text-wrap {
+            flex: 1;
+            padding-top: 6px;
+          }
+          .stay-text-wrap h2 {
+            font-size: 22px !important;
+          }
+          .stay-text-wrap p {
+            font-size: 15px !important;
+          }
+        }
+      `}</style>
+
       {/* ── NAV ── */}
       <nav
         style={{
@@ -123,50 +155,55 @@ export default async function Stays() {
 
       {/* ── STAYS LIST ── */}
       <main style={{ padding: "4px 24px 0" }}>
-        <div style={{ display: "flex", flexDirection: "column", gap: 52 }}>
+        <div className="stays-list" style={{ display: "flex", flexDirection: "column", gap: 52 }}>
           {data.stays.map((stay, i) => (
-            <article key={i}>
-              {/* Carousel */}
-              <StayCarousel
-                images={stay.images || []}
-                name={stay.name}
-              />
+            <article key={i} className="stay-article">
 
-              {/* Name */}
-              <h2
-                style={{
-                  fontSize: 18,
-                  fontWeight: 600,
-                  margin: "0 0 8px",
-                  letterSpacing: "0.005em",
-                  color: "#111",
-                  lineHeight: 1.3,
-                }}
-              >
-                {stay.name}
-              </h2>
+              {/* ── Carousel (left on desktop) ── */}
+              <div className="stay-carousel-wrap">
+                <StayCarousel
+                  images={stay.images || []}
+                  name={stay.name}
+                />
+              </div>
 
-              {/* Description — 2-line clamp */}
-              <p
-                style={{
-                  fontSize: 13,
-                  color: "#777",
-                  margin: "0 0 18px",
-                  lineHeight: 1.65,
-                  fontWeight: 400,
+              {/* ── Text + CTA (right on desktop) ── */}
+              <div className="stay-text-wrap">
+                {/* Name */}
+                <h2
+                  style={{
+                    fontSize: 18,
+                    fontWeight: 600,
+                    margin: "0 0 8px",
+                    letterSpacing: "0.005em",
+                    color: "#111",
+                    lineHeight: 1.3,
                   }}
-              >
-                {stay.description}
-              </p>
+                >
+                  {stay.name}
+                </h2>
 
-              {/* Price row + CTA */}
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                }}
-              >
+                {/* Description */}
+                <p
+                  style={{
+                    fontSize: 13,
+                    color: "#777",
+                    margin: "0 0 18px",
+                    lineHeight: 1.65,
+                    fontWeight: 400,
+                  }}
+                >
+                  {stay.description}
+                </p>
+
+                {/* Price row + CTA */}
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                  }}
+                >
                 {/* Price */}
                 <div>
                   <span
@@ -226,18 +263,9 @@ export default async function Stays() {
                   </svg>
                   Inquire Now
                 </a>
-              </div>
+                </div>
+              </div>{/* end stay-text-wrap */}
 
-              {/* Divider */}
-              {i < data.stays.length - 1 && (
-                <div
-                  style={{
-                    height: 1,
-                    backgroundColor: "#f0f0f0",
-                    marginTop: 52,
-                  }}
-                />
-              )}
             </article>
           ))}
         </div>
