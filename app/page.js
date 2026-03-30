@@ -86,7 +86,7 @@ export default async function Home() {
         }
         @media (min-width: 1024px) {
           .ig-embed-frame { height: 1000px !important; }
-          .ig-embed-wrap { width: 50%; }
+          .ig-embed-wrap { width: 50%; margin: 0 auto; }
         }
       `}</style>
 
