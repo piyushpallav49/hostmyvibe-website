@@ -377,7 +377,7 @@ export default async function Home() {
               height="480"
               frameBorder="0"
               scrolling="no"
-              allowTransparency="true"
+              allowtransparency="true"
               allow="encrypted-media"
               className="ig-embed-frame"
               style={{ display: "block", border: "none" }}
