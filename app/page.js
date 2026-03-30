@@ -120,7 +120,7 @@ export default async function Home() {
         <div style={{ display: "flex", gap: 22, alignItems: "center" }}>
           {[
             { label: "Stays", href: "/stays" },
-            { label: "FAQ", href: "#faq" },
+            { label: "FAQ", href: "/faq" },
             { label: "Contact", href: "/contact" },
           ].map(({ label, href }) => (
             <a

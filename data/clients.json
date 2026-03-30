@@ -27,6 +27,44 @@
     "instagram": "https://www.instagram.com/freespiritstribe",
     "facebook": "https://www.facebook.com/freespiritstribe",
     "contactDescription": "Whether you have a question about our rooms or need local recommendations, feel free to connect to us.",
+    "faq": {
+      "bookingNote": "For the best rates and instant confirmation, we recommend reaching out directly via WhatsApp or a quick phone call.",
+      "locationNote": "We are located 45 minutes from the main airport. A private winding road leads you through the cedar forest directly to our gates.",
+      "mapLat": 32.105,
+      "mapLon": 77.175,
+      "googleMapsUrl": "https://maps.google.com/?q=Naggar,+Himachal+Pradesh,+India",
+      "amenities": [
+        { "label": "High-speed WiFi",  "icon": "wifi"     },
+        { "label": "Organic Meals",    "icon": "meals"    },
+        { "label": "Hot Water",        "icon": "hotwater" },
+        { "label": "AC / Heater",      "icon": "ac"       },
+        { "label": "Mini-bar",         "icon": "minibar"  },
+        { "label": "Espresso",         "icon": "espresso" }
+      ],
+      "thingsToDo": [
+        {
+          "title": "Hike Naggar Trails",
+          "description": "Explore hidden trails leading to ancient wooden temples.",
+          "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=200&q=85"
+        },
+        {
+          "title": "River Meditation",
+          "description": "A short 10-minute walk takes you to a secluded spot by the river.",
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&q=85"
+        },
+        {
+          "title": "Local Pottery",
+          "description": "Visit the artisan workshop and try your hand at the wheel.",
+          "image": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=200&q=85"
+        }
+      ],
+      "listingLinks": [
+        { "name": "Airbnb",        "icon": "airbnb",      "url": "https://www.airbnb.com"         },
+        { "name": "Instagram",     "icon": "instagram",   "url": "https://www.instagram.com/freespiritstribe" },
+        { "name": "TripAdvisor",   "icon": "tripadvisor", "url": "https://www.tripadvisor.com"    },
+        { "name": "Booking.com",   "icon": "booking",     "url": "https://www.booking.com"        }
+      ]
+    },
     "stays": [
       {
         "name": "The Cedar Nest",
