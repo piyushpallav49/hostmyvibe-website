@@ -168,11 +168,7 @@ export default async function Stays() {
                   margin: "0 0 18px",
                   lineHeight: 1.65,
                   fontWeight: 400,
-                  display: "-webkit-box",
-                  WebkitLineClamp: 2,
-                  WebkitBoxOrient: "vertical",
-                  overflow: "hidden",
-                }}
+                  }}
               >
                 {stay.description}
               </p>
