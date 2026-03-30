@@ -81,6 +81,12 @@ export default async function Home() {
           }
         }
 
+        @media (min-width: 768px) {
+          .ig-embed-frame { height: 800px !important; }
+        }
+        @media (min-width: 1024px) {
+          .ig-embed-frame { height: 1000px !important; }
+        }
       `}</style>
 
       {/* ── NAVBAR ── */}
@@ -371,6 +377,7 @@ export default async function Home() {
               scrolling="no"
               allowTransparency="true"
               allow="encrypted-media"
+              className="ig-embed-frame"
               style={{ display: "block", border: "none" }}
             />
           </div>
